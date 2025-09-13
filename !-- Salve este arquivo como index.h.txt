@@ -1,0 +1,207 @@
+<!-- Salve este arquivo como index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>30 Dias para uma Vida Mais Saudável — E-book + Plano</title>
+  <meta name="description" content="Guia prático de 30 dias com receitas, exercícios e hábitos para ter mais energia e saúde sem complicação."/>
+  <style>
+    :root{
+      --accent:#2e8b57;
+      --accent-dark:#236443;
+      --cta:#ff5722;
+      --bg:#f5f7f6;
+      --card:#ffffff;
+      --muted:#666;
+      --maxw:980px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;font-family:Inter,Arial,Helvetica,sans-serif;background:var(--bg);color:#111;
+      -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+    }
+    header{
+      background:linear-gradient(90deg,var(--accent),var(--accent-dark));
+      color:#fff;padding:40px 20px;text-align:center;
+    }
+    header .wrap{max-width:var(--maxw);margin:0 auto;}
+    h1{margin:0;font-size:28px;letter-spacing:0.2px;}
+    p.lead{margin:10px 0 0;font-size:16px;opacity:0.95}
+    .container{max-width:var(--maxw);margin:26px auto;padding:0 18px;}
+    .hero{
+      display:grid;grid-template-columns:1fr 360px;gap:20px;align-items:center;
+    }
+    .card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 20px rgba(20,20,20,0.06);}
+    .features ul{padding-left:18px;margin:0}
+    .price {font-size:22px;margin:10px 0}
+    .oldprice{color:var(--muted);text-decoration:line-through;margin-right:8px}
+    .btn{
+      display:inline-block;background:var(--cta);color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600;
+      box-shadow:0 6px 18px rgba(255,87,34,0.18);
+    }
+    .btn:active{transform:translateY(1px)}
+    .small{font-size:14px;color:var(--muted)}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+    .benefit{display:flex;gap:12px;align-items:flex-start}
+    .badge{background:var(--accent);color:#fff;padding:6px 10px;border-radius:999px;font-weight:700;font-size:13px}
+    footer{padding:20px;text-align:center;color:var(--muted);font-size:13px;margin-top:30px}
+
+    /* Responsivo */
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr; }
+      .grid-3{grid-template-columns:1fr; }
+      header{padding:32px 12px}
+      h1{font-size:24px}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <h1>30 Dias para uma Vida Mais Saudável</h1>
+      <p class="lead">E-book + Plano prático de 30 dias com receitas + exercícios rápidos + rotina de bem-estar.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <div class="card">
+          <h2>Transforme sua rotina em 30 dias</h2>
+          <p class="small">Um plano acessível e realista para quem quer mais energia, melhor sono e uma alimentação equilibrada sem dietas malucas.</p>
+
+          <div style="margin-top:16px" class="features">
+            <h3 style="margin-bottom:8px">O que você vai receber</h3>
+            <ul>
+              <li>E-book de ~30 páginas com receitas simples e nutritivas</li>
+              <li>Plano prático dia-a-dia (checklist imprimível)</li>
+              <li>Rotina de exercícios de 10-20 min para fazer em casa</li>
+              <li>Técnicas de sono, foco e redução de ansiedade</li>
+              <li>Bônus: checklist imprimível + mini-guia de meditação</li>
+            </ul>
+          </div>
+
+          <div style="margin-top:18px">
+            <div class="price">
+              <span class="oldprice">R$ 97</span>
+              <strong>R$ 29,90</strong>
+            </div>
+            <a class="btn" href="#checkout">Quero Comprar Agora</a>
+            <p class="small" style="margin-top:8px">Pagamento seguro • Entrega imediata por download</p>
+          </div>
+        </div>
+
+        <div style="margin-top:16px" class="card">
+          <h3>Por que funciona?</h3>
+          <div class="grid-3">
+            <div>
+              <div class="benefit"><div class="badge">1</div><div><strong>Simples</strong><div class="small">Passos fáceis, sem complicação.</div></div></div>
+            </div>
+            <div>
+              <div class="benefit"><div class="badge">2</div><div><strong>Rápido</strong><div class="small">Exercícios de 10-20 minutos.</div></div></div>
+            </div>
+            <div>
+              <div class="benefit"><div class="badge">3</div><div><strong>Barato</strong><div class="small">Receitas econômicas.</div></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:16px" class="card">
+          <h3>Depoimentos</h3>
+          <p><strong>Mariana R.</strong> — "Segui o plano e minha energia melhorou muito. Super prático!"</p>
+          <p><strong>Lucas P.</strong> — "As receitas são fáceis e gostosas. Recomendo!"</p>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card" style="text-align:center">
+          <!-- Substitua pela sua imagem de capa: /assets/ebook-capa.jpg -->
+          <img src="https://via.placeholder.com/300x420?text=Capa+do+E-book" alt="Capa do E-book" style="width:100%;border-radius:8px;margin-bottom:12px">
+          <h3 style="margin:6px 0">E-book + Plano 30 dias</h3>
+          <p class="small">Formato: PDF | Entrega imediata</p>
+
+          <div style="margin-top:12px">
+            <div style="font-size:14px" class="small"><span class="oldprice" style="text-decoration:line-through;color:#999">R$ 97</span> <strong>R$ 29,90</strong></div>
+            <a class="btn" href="#checkout" style="display:inline-block;margin-top:10px">COMPRAR AGORA</a>
+          </div>
+
+          <p class="small" style="margin-top:10px">Garantia de 7 dias • Suporte por e-mail</p>
+        </div>
+      </aside>
+    </section>
+
+    <section style="margin-top:26px" class="card">
+      <h2>O que tem dentro do e-book</h2>
+      <ul>
+        <li>Introdução e como usar o plano</li>
+        <li>30 receitas rápidas e econômicas</li>
+        <li>Plano de exercícios semanais (com vídeo links opcionais)</li>
+        <li>Checklists diários e printable</li>
+        <li>Mini-guia de meditação e dicas de sono</li>
+      </ul>
+      <p class="small" style="margin-top:8px">Tamanho aproximado: 25–35 páginas. Arquivo em PDF que será disponibilizado após o pagamento.</p>
+    </section>
+
+    <!-- CHECKOUT / PAGAMENTO -->
+    <section id="checkout" style="margin-top:22px" class="card">
+      <h2>Como pagar</h2>
+      <p class="small">Escolha a forma que preferir. Após o pagamento, você receberá um link de download (ou será redirecionado para a página de entrega).</p>
+
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px;">
+        <!-- PayPal / Cartão -->
+        <div style="flex:1;min-width:260px" class="card">
+          <h3>Cartão / PayPal</h3>
+          <p class="small">Pague com cartão ou PayPal e receba o download imediato.</p>
+          <!-- Substitua href pelo link gerado do PayPal ou da plataforma que usar -->
+          <a class="btn" href="[COLE_AQUI_LINK_PAYPAL_OU_PAGAMENTO]" target="_blank" rel="noopener">Pagar com PayPal/Cartão</a>
+        </div>
+
+        <!-- PIX -->
+        <div style="flex:1;min-width:260px" class="card">
+          <h3>PIX (imediato)</h3>
+          <p class="small">Pague com o PIX — envie o comprovante para receber o link de download.</p>
+
+          <!-- Substitua o texto abaixo com sua chave PIX e/ou coloque a imagem do QR code -->
+          <p style="margin:8px 0"><strong>Chave PIX:</strong> <span style="color:var(--accent-dark)">[COLE_SUA_CHAVE_PIX_AQUI]</span></p>
+
+          <!-- Placeholder para QR code — substitua pela sua imagem -->
+          <img src="https://via.placeholder.com/220x220?text=QR+PIX" alt="QR code PIX (substitua)" style="max-width:220px;border-radius:8px">
+          <p class="small" style="margin-top:8px">Após o pagamento, envie o comprovante para: <strong>[seu-email@exemplo.com]</strong></p>
+        </div>
+
+        <!-- Transferência / Boleto ou outra plataforma -->
+        <div style="flex:1;min-width:260px" class="card">
+          <h3>Outras formas</h3>
+          <p class="small">Boleto/Transferência — entre em contato no e-mail abaixo com o comprovante.</p>
+          <p class="small"><strong>E-mail para contato:</strong> [seu-email@exemplo.com]</p>
+        </div>
+      </div>
+
+      <p class="small" style="margin-top:12px">Depois do pagamento: você será redirecionado para o arquivo de download ou receberá o link por e-mail em até 30 minutos (geralmente instantâneo).</p>
+    </section>
+
+    <section style="margin-top:18px" class="card">
+      <h2>Garantia e Suporte</h2>
+      <p class="small">Se por qualquer razão você não ficar satisfeito(a), ofereço garantia de 7 dias — devolução total do valor (após verificação). Suporte por e-mail: <strong>[seu-email@exemplo.com]</strong></p>
+    </section>
+
+    <footer>
+      <p>&copy; <span id="year"></span> — 30 Dias para uma Vida Mais Saudável • Todos os direitos reservados</p>
+    </footer>
+  </main>
+
+  <script>
+    // Atualiza o ano no rodapé
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Pequena validação para lembrar o vendedor de substituir placeholders
+    (function(){
+      var html = document.documentElement.innerHTML;
+      if(html.indexOf('[COLE_AQUI_LINK_PAYPAL_OU_PAGAMENTO]')>-1 || html.indexOf('[COLE_SUA_CHAVE_PIX_AQUI]')>-1){
+        console.warn('Lembre-se de substituir os placeholders do pagamento por seus links/chave PIX e e-mail.');
+      }
+    })();
+  </script>
+</body>
+</html>
